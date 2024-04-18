@@ -1,0 +1,15 @@
+{
+  "name": "assessment_associate_qa_engineer_carry1st",
+  "version": "1.0.0",
+  "description": "Section A Test Case Writing, Exploratory Test and Defect Reporting.  Section B Game Testing Concepts. Section C: API Automation (Any of Postman, REST Assured, Python, or Cypress)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Praisegod Siphesihle Thala",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^13.7.3",
+    "xvfb": "^0.4.0"
+  }
+}
