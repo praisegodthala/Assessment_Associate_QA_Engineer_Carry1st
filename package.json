@@ -9,7 +9,9 @@
   "author": "Praisegod Siphesihle Thala",
   "license": "ISC",
   "dependencies": {
+    "chai": "^5.1.0",
     "cypress": "^13.7.3",
+    "cypress-expect": "^3.1.0",
     "xvfb": "^0.4.0"
   }
 }
