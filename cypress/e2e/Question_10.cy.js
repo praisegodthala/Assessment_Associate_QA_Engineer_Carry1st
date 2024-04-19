@@ -19,6 +19,8 @@ describe("HTTP Request", function(){
     .then((response)=>{
      expect(response.status).to.eq(200);
      cy.log(`name: ${response.body[0].name}`,`username: ${response.body[0].username}`,`email: ${response.body[0].email}`)
+     //Print a user’s name, email,and address to console 
+     //cy.log(`name: ${response.body[0].name}`,`username: ${response.body[0].username}`,`email: ${response.body[0].email}`)
   })
   })
   //Method to get userid = 5 user’s associated posts
